@@ -1,4 +1,4 @@
-# 🖨️ PilotPrint
+# 🖨️ PrintPilot
 
 An end-to-end **smart print queue and print-shop management system** connecting a native **Kotlin Android application** (`app-main`) with a live **TypeScript web dashboard** (`print-pilot`) for print shop operators.
 
